@@ -1,6 +1,21 @@
 {
   "annual": [
     {
+      "end": "2026-09-27",
+      "period": "2026 FY",
+      "operating_income": 3691.1,
+      "net_income": 2526.7,
+      "eps_diluted": 2.21,
+      "eps_basic": 2.22,
+      "operating_cash_flow": 4988.4,
+      "capex": 1263.6,
+      "assets": 28389.9,
+      "liabilities": 36051.7,
+      "current_assets": 7671.4,
+      "current_liabilities": 10113.8,
+      "free_cash_flow": 3724.7999999999997
+    },
+    {
       "end": "2025-09-28",
       "period": "2025 FY",
       "operating_income": 2936.6,
@@ -601,6 +616,19 @@
     }
   ],
   "quarterly": [
+    {
+      "end": "2026-09-27",
+      "period": "2026 FY Q4",
+      "operating_income": 991.8,
+      "net_income": 677.1,
+      "assets": 28389.9,
+      "liabilities": 36051.7,
+      "operating_cash_flow": 1384.3,
+      "capex": 375.8,
+      "current_assets": 7671.4,
+      "current_liabilities": 10113.8,
+      "free_cash_flow": 1008.5
+    },
     {
       "end": "2026-06-28",
       "period": "2026 Q3",
@@ -1795,6 +1823,6 @@
       "cash": 297.0
     }
   ],
-  "updated_at": "2026-11-05 05:59 UTC",
+  "updated_at": "2026-12-05 06:59 UTC",
   "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000829224.json"
 }
